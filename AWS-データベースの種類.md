@@ -6,10 +6,10 @@ AWS で使用できるデータベースの種類をまとめます。
     * よく見るやつ。表形式（行志向）で、関連があるデータを扱う。
     * Amazon Aurora | Amazon RDS | Amazon Redshift
 * キーバリュー
-    * キーとバリューの組み合わせ。速く、分散しやすい
+    * キーとバリューの組み合わせ。単純なため、速くて分散しやすい
     * Amazon DynamoDB
 * インメモリ
-    * メモリを利用している。
+    * メモリを利用しているため、高速。
     * Amazon ElastiCache for Memcached | Amazon ElastiCache for Redis
 * ドキュメント
     * JSON/XML
