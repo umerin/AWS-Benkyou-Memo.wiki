@@ -1,5 +1,6 @@
 ## はじめに
 AWS で使用できるデータベースの種類をまとめます。
+それぞれ対応するサービスを併記しますが、比較対象として適切でないものが横並びになっていたりします。
 
 ## ８種類
 * リレーショナル
@@ -27,6 +28,12 @@ AWS で使用できるデータベースの種類をまとめます。
     * 銀行など
     * Amazon QLDB
 
+## Amazon Aurora と Amazon RDS　の違い
+Amazon Aurora はデータベースエンジンの１つ
+Amazon RDS はその他のデータベースエンジンを利用できるサービス。
+
+Amazon Auroraは MySQL と PosgreSQL に互換性があるクラウド特化型のデータベースエンジン
 
 ## 参考サイト
 https://aws.amazon.com/jp/products/databases/
+https://qiita.com/decoricky/items/453308fbe8f7dfd956f6
